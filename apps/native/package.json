@@ -12,20 +12,20 @@
     "clean": "rimraf dist .next .turbo src-tauri/target"
   },
   "dependencies": {
-    "@tauri-apps/api": "^2.12.4",
-    "@tauri-apps/plugin-opener": "^2.7.2",
+    "@tauri-apps/api": "^2.13.0",
+    "@tauri-apps/plugin-opener": "^2.7.3",
     "@workspace/core": "workspace:*",
     "@workspace/i18n": "workspace:*",
     "@workspace/ui": "workspace:*",
-    "lucide-react": "^1.55.0",
-    "next": "^16.4.5",
+    "lucide-react": "^1.86.0",
+    "next": "^16.4.6",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@tauri-apps/cli": "^2.12.4",
-    "@types/node": "^26.6.5",
-    "@types/react": "^19.3.0",
+    "@tauri-apps/cli": "^2.13.0",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@workspace/typescript-config": "workspace:*",
     "typescript": "~7.0.2"
