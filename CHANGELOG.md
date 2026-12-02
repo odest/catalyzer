@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.1.6](https://github.com/odest/catalyzer/compare/v2.1.5...v2.1.6) (2026-12-02)
+
+
+### Build System
+
+* **deps:** bump cookie from 0.18.1 to 0.18.3 in /apps/native/src-tauri ([#94](https://github.com/odest/catalyzer/issues/94)) ([6f88682](https://github.com/odest/catalyzer/commit/6f8868241b340f50359185664548809cad670463))
+* **deps:** bump next from 16.4.3 to 16.4.5 ([#93](https://github.com/odest/catalyzer/issues/93)) ([4f0e248](https://github.com/odest/catalyzer/commit/4f0e248107befd04db5fa133f14998f59b45211d))
+* **deps:** update dependencies across packages ([8abf885](https://github.com/odest/catalyzer/commit/8abf8857045157d6aef3545c8d7728568fd698bc))
+
 ## [2.1.5](https://github.com/odest/catalyzer/compare/v2.1.4...v2.1.5) (2026-10-28)
 
 
