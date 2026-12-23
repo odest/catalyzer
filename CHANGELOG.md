@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.7](https://github.com/odest/catalyzer/compare/v2.1.6...v2.1.7) (2026-12-23)
+
+
+### Continuous Integration
+
+* keep open release pull requests up to date ([ecaf3a0](https://github.com/odest/catalyzer/commit/ecaf3a007b68b8b1ee414a8bf83fede3be9fe5f6))
+
 ## [2.1.6](https://github.com/odest/catalyzer/compare/v2.1.5...v2.1.6) (2026-12-02)
 
 
